@@ -1,0 +1,1 @@
+Este es el segundo archivo de la práctica de Git.
